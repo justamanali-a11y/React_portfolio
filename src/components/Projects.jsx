@@ -3,6 +3,7 @@ import { ExternalLink, Github, Info } from 'lucide-react'
 import { projects } from '../data.js'
 import Autoplay from 'embla-carousel-autoplay'
 
+
 import {
   Carousel,
   CarouselContent,

@@ -13,6 +13,13 @@ import nitImg from './assets/nit.jpg'
 import gfgImg from './assets/gfg.jpg'
 import microImg from './assets/micro.jpg'
 
+
+import ecommerceImg from './assets/ecommerce.png'
+import movieImg from './assets/movies.png'
+import recipeImg from './assets/recipe.png'
+import studentImg from './assets/student-dashboard.png'
+import thradeImg from './assets/thrade.png'
+
 export const EMAIL = 'YOUR_EMAIL@example.com'
 
 export const navItems = [
@@ -134,30 +141,13 @@ export const certificates = [
   },
 ]
 
+
 export const projects = [
-  // {
-  //   title: 'EventSphere',
-  //   subtitle: 'Event Discovery Platform',
-  //   subtitleClass: 'text-fuchsia-600 dark:text-fuchsia-400',
-  //   badge: 'Frontend',
-  //   gradient: 'from-indigo-600 via-purple-600 to-fuchsia-600',
-  //   image: '/assets/eventsphere-preview.png',
-  //   description:
-  //     'An event discovery frontend where users can explore events and view featured experiences through a responsive interface built with React, JavaScript, Tailwind CSS, and Axios.',
-  //   tags: ['React', 'JavaScript', 'Tailwind CSS', 'Axios', 'Embla Carousel'],
-  //   demo: '#ADD_EVENTSPHERE_LINK',
-  //   backend: '#ADD_EVENTSPHERE_LINK',
-  //   github: '#ADD_EVENTSPHERE_LINK',
-  // },
- 
- 
   {
     title: 'Employee Management System',
     subtitle: 'Employee Task & Management Dashboard',
     subtitleClass: 'text-rose-600 dark:text-rose-400',
-    // badge: 'React Application',
     gradient: 'from-rose-500 via-orange-500 to-amber-500',
-    image: '/assets/employee-management-preview.png',
     description:
       'A responsive Employee Management System built with React, JavaScript, and Tailwind CSS. Features role-based admin access, React Router navigation, LocalStorage for data persistence, and employee task management.',
     tags: [
@@ -177,9 +167,8 @@ export const projects = [
     title: 'Student Dashboard',
     subtitle: 'Student Analytics & Performance Dashboard',
     subtitleClass: 'text-cyan-600 dark:text-cyan-400',
-    // badge: 'React Application',
     gradient: 'from-cyan-600 via-blue-600 to-indigo-600',
-    image: '/assets/student-dashboard-preview.png',
+    image: studentImg,
     description:
       'A responsive Student Dashboard built with React, JavaScript, and Tailwind CSS. Includes reusable Custom Hooks, interactive analytics graphs, and LocalStorage for persistent data management.',
     tags: [
@@ -199,9 +188,8 @@ export const projects = [
     title: 'Recipe Finder',
     subtitle: 'Recipe Discovery & Infinite Pagination',
     subtitleClass: 'text-orange-600 dark:text-orange-400',
-    // badge: 'React Application',
     gradient: 'from-orange-500 via-rose-500 to-amber-500',
-    image: '/assets/recipe-finder-preview.png',
+    image: recipeImg,
     description:
       'A responsive Recipe Finder application built with React and Tailwind CSS. Integrated DummyJSON API to discover recipes, LocalStorage for data persistence, and infinite pagination for seamless recipe browsing.',
     tags: [
@@ -221,9 +209,8 @@ export const projects = [
     title: 'E-commerce Platform',
     subtitle: 'Frontend Shopping Platform',
     subtitleClass: 'text-fuchsia-600 dark:text-fuchsia-400',
-    // badge: 'Frontend Project',
     gradient: 'from-violet-600 via-purple-600 to-fuchsia-600',
-    image: '/assets/ecommerce-preview.png',
+    image: ecommerceImg,
     description:
       'A responsive E-commerce frontend built using HTML, CSS, Tailwind CSS, and JavaScript. Integrated DummyJSON API for product data and LocalStorage for client-side data persistence.',
     tags: [
@@ -239,47 +226,43 @@ export const projects = [
     github: 'https://github.com/justamanali-a11y',
   },
 
-   
-{
-  title: 'Thread Project',
-  subtitle: 'Social Media Frontend Interface',
-  subtitleClass: 'text-sky-600 dark:text-sky-400',
-  // badge: 'Frontend Project',
-  gradient: 'from-sky-500 via-blue-600 to-indigo-600',
-  image: '/assets/thread-preview.png',
-  description:
-    'A frontend web project built using HTML, CSS, and JavaScript, featuring an interactive user interface and responsive design.',
-  tags: [
-    'HTML',
-    'CSS',
-    'JavaScript',
-    'Responsive UI',
-  ],
-  demo: 'https://justamanali-a11y.github.io/thrade-Project/',
-  github: 'https://github.com/justamanali-a11y',
-},
+  {
+    title: 'Thread Project',
+    subtitle: 'Social Media Frontend Interface',
+    subtitleClass: 'text-sky-600 dark:text-sky-400',
+    gradient: 'from-sky-500 via-blue-600 to-indigo-600',
+    image: thradeImg,
+    description:
+      'A frontend web project built using HTML, CSS, and JavaScript, featuring an interactive user interface and responsive design.',
+    tags: [
+      'HTML',
+      'CSS',
+      'JavaScript',
+      'Responsive UI',
+    ],
+    demo: 'https://justamanali-a11y.github.io/thrade-Project/',
+    github: 'https://github.com/justamanali-a11y',
+  },
 
-{
-  title: 'MovieHub',
-  subtitle: 'Movie Search & Discovery Platform',
-  subtitleClass: 'text-purple-600 dark:text-purple-400',
-  // badge: 'Frontend Project',
-  gradient: 'from-purple-600 via-indigo-600 to-blue-600',
-  image: '/assets/moviehub-preview.png',
-  description:
-    'A movie search and discovery application built using HTML, CSS, Tailwind CSS, and JavaScript. Integrated a movie API to fetch and display movie information, with LocalStorage for client-side data persistence.',
-  tags: [
-    'HTML',
-    'CSS',
-    'Tailwind CSS',
-    'JavaScript',
-    'Movie API',
-    'LocalStorage',
-    'Search Functionality',
-    'Responsive UI',
-  ],
-  demo: 'https://justamanali-a11y.github.io/Movie-hub/',
-  github: 'https://github.com/justamanali-a11y',
-},
-
+  {
+    title: 'MovieHub',
+    subtitle: 'Movie Search & Discovery Platform',
+    subtitleClass: 'text-purple-600 dark:text-purple-400',
+    gradient: 'from-purple-600 via-indigo-600 to-blue-600',
+    image: movieImg,
+    description:
+      'A movie search and discovery application built using HTML, CSS, Tailwind CSS, and JavaScript. Integrated a movie API to fetch and display movie information, with LocalStorage for client-side data persistence.',
+    tags: [
+      'HTML',
+      'CSS',
+      'Tailwind CSS',
+      'JavaScript',
+      'Movie API',
+      'LocalStorage',
+      'Search Functionality',
+      'Responsive UI',
+    ],
+    demo: 'https://justamanali-a11y.github.io/Movie-hub/',
+    github: 'https://github.com/justamanali-a11y',
+  },
 ]
