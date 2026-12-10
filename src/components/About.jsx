@@ -22,8 +22,8 @@ export default function About() {
               <Terminal className="w-5 h-5" />
             </div>
             <div>
-              <p className="text-xs text-gray-500 dark:text-gray-400">Focus Area</p>
-              <p className="text-sm font-semibold">Fullstack software developer</p>
+              <p className="text-xs text-black dark:text-gray-400">Focus Area</p>
+              <p className="text-sm font-semibold text-black">Fullstack software developer</p>
             </div>
           </div>
         </div>

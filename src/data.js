@@ -12,6 +12,7 @@ import hackerImg from './assets/hacker.jpg'
 import nitImg from './assets/nit.jpg'
 import gfgImg from './assets/gfg.jpg'
 import microImg from './assets/micro.jpg'
+import AiImg from './assets/Ai.png'
 
 
 import ecommerceImg from './assets/ecommerce.png'
@@ -19,6 +20,12 @@ import movieImg from './assets/movies.png'
 import recipeImg from './assets/recipe.png'
 import studentImg from './assets/student-dashboard.png'
 import thradeImg from './assets/thrade.png'
+
+
+import listImg from './assets/list.jpg'
+import smartImg from './assets/smart.jpg'
+import jiocoderImg from './assets/jiocoder.png'
+
 
 export const EMAIL = 'YOUR_EMAIL@example.com'
 
@@ -88,29 +95,6 @@ export const skillGroups = [
   },
 ]
 
-export const achievements = [
-  {
-    iconName: 'trophy',
-    iconBox: 'bg-amber-100 dark:bg-amber-900/40 text-amber-600 dark:text-amber-300',
-    badge: 'Hackathon',
-    badgeClass: 'bg-amber-100 dark:bg-amber-900/40 text-amber-700 dark:text-amber-300',
-    title: 'Smart India Hackathon 2026',
-    text: 'Selected for the JNU Internal Smart India Hackathon 2026 college round as part of the FarmerDetect project team as a Frontend Developer.',
-    meta: 'Jaipur National University',
-  },
-  {
-    iconName: 'briefcase',
-    iconBox: 'bg-blue-100 dark:bg-blue-900/40 text-blue-600 dark:text-blue-300',
-    badge: 'Internship',
-    badgeClass: 'bg-blue-100 dark:bg-blue-900/40 text-blue-700 dark:text-blue-300',
-    title: 'Front-End Development Internship',
-    text: 'Completed a remote Front-End Development Internship at Saiket Systems, working on practical frontend development tasks and projects.',
-    meta: 'Saiket Systems | May – June 2026',
-  },
-]
-
-// Alias: purane code me `experiences` import ho raha ho to wo bhi chalega
-export const experiences = achievements
 
 export const certificates = [
   {
@@ -137,6 +121,13 @@ export const certificates = [
     image: microImg,
     name: 'microsoft foundry IQ',
     issuer: 'microsoft',
+    link: 'CERTIFICATE_LINK',
+  },
+
+   {
+    image: AiImg,
+    name: 'SkillQuests-Generative AI Literacy',
+    issuer: 'simplelearn',
     link: 'CERTIFICATE_LINK',
   },
 ]
@@ -265,4 +256,53 @@ export const projects = [
     demo: 'https://justamanali-a11y.github.io/Movie-hub/',
     github: 'https://github.com/justamanali-a11y',
   },
+]
+
+
+
+
+
+export const achievmet = [
+  {
+    iconName: 'trophy',
+
+    iconBox:
+      'bg-amber-100 dark:bg-amber-900/40 text-amber-600 dark:text-amber-300',
+
+    badge: 'Hackathon',
+
+    badgeClass:
+      'bg-amber-100 dark:bg-amber-900/40 text-amber-700 dark:text-amber-300',
+
+    title: 'Smart India Hackathon 2026',
+
+    text: 'Proud to be part of the Smart India Hackathon 2026 journey. Our team, DGS ORIGINALS, was selected for the Jaipur National University internal college round with our project FarmerDetect. I contributed as a Frontend Developer, working with the team to build an accessible and user-friendly interface for the project.',
+
+    meta: 'Jaipur National University | Frontend Developer',
+
+    project: 'FarmerDetect',
+
+    teamName: 'DGS ORIGINALS',
+
+    teamList: listImg,
+
+    teamPhotos: [smartImg],
+  },
+
+  {
+  iconName: 'trophy',
+  iconBox:
+    'bg-blue-100 dark:bg-blue-900/40 text-blue-600 dark:text-blue-300',
+  badge: 'Hackathon Participation',
+  badgeClass:
+    'bg-blue-100 dark:bg-blue-900/40 text-blue-700 dark:text-blue-300',
+  title: 'JioCoder Online Hackathon',
+  text: 'Participated individually in the JioCoder Online Hackathon with my project LostIts. This experience helped me apply my development skills, strengthen problem-solving, and gain practical experience through a hackathon.',
+  meta: 'Individual Participation | JioCoder',
+  project: 'LostIts',
+  teamName: 'Solo Participant',
+  teamList: null,
+  teamPhotos: [],
+  certificate: jiocoderImg,
+},
 ]
