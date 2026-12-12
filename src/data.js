@@ -20,6 +20,7 @@ import movieImg from './assets/movies.png'
 import recipeImg from './assets/recipe.png'
 import studentImg from './assets/student-dashboard.png'
 import thradeImg from './assets/thrade.png'
+import verseImg from './assets/verse.png'
 
 
 import listImg from './assets/list.jpg'
@@ -254,6 +255,27 @@ export const projects = [
       'Responsive UI',
     ],
     demo: 'https://justamanali-a11y.github.io/Movie-hub/',
+    github: 'https://github.com/justamanali-a11y',
+  },
+
+
+    {
+    title: 'Search Movies with versa',
+    subtitle: 'Movie Search & Discovery Platform',
+    subtitleClass: 'text-rose-600 dark:text-rose-400',
+    gradient: 'from-rose-500 via-orange-500 to-amber-500',
+    image: verseImg,
+    description:
+      'A responsive Movie Search & Discovery Platform built with React, JavaScript, and Tailwind CSS. Features role-based admin access, React Router navigation, LocalStorage for data persistence',
+    tags: [
+      'React',
+      'JavaScript',
+      'Tailwind CSS',
+      'React Router',
+      'LocalStorage',
+      'Responsive UI',
+    ],
+    demo: 'https://explore-movies-zeta.vercel.app/',
     github: 'https://github.com/justamanali-a11y',
   },
 ]
