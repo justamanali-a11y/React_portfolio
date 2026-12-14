@@ -12,6 +12,7 @@ import Projects from './components/Projects.jsx'
 import Contact from './components/Contact.jsx'
 import Footer from './components/Footer.jsx'
 import Toast from './components/Toast.jsx'
+import AutoScroll from './components/AutoScroll.jsx'
 
 function getInitialTheme() {
   try {
@@ -78,6 +79,9 @@ export default function App() {
         isDark={isDark}
         onToggleTheme={() => setIsDark((previous) => !previous)}
       />
+
+      {/* Automatic page scrolling */}
+      <AutoScroll />
 
       <main>
         <Hero showToast={showToast} />
